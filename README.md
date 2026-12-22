@@ -1,5 +1,7 @@
 # Capacitated Team Orienteering Problem for Last-Mile Delivery
 
+This project was completed as part of **Operations Research and Computational Intelligence**, a compulsory course within the Operations Research and Business Analytics specialisation taught by Professor Eleftherios Manousakis, who also evaluated the project. Among all participants in the specialisation, the Mandatory CTOP solution **tied for first place**, achieving the proven global optimum, while the Standard CTOP solution tied for second place, falling just 3 profit units short of the proven global optimum.
+
 Given a fleet that cannot serve every customer within one shift, which stops should it serve, and in what order? This project solves two variants of that routing problem on the same instance of **350 customers and 5 vehicles**.
 
 [Read the full assignment brief (PDF, in Greek)](docs/assignment.pdf)
